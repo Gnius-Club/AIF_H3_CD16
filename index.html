@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciudadanía Digital 16: Uranio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <header>
+        <h1><span class="book-icon">🧑‍💻</span> <strong>Ciudadanía Digital Misión 16:Uranio</strong></h1>
+        <div class="header-widgets">
+            <div class="timer-container">
+                <span id="timer">⏱️ 00:00</span>
+                <button id="startStop">Start</button>
+                <button id="reset">Reset</button>
+            </div>
+            <div class="theme-toggle">
+                <i class="fas fa-sun"></i>
+                <label class="switch">
+                    <input type="checkbox" id="theme-toggle-input">
+                    <span class="slider round"></span>
+                </label>
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <aside class="activity-list">
+            <h2>Actividades</h2>
+            <ul>
+                <li><a href="#activity-0">👁️</a></li>
+                <li><a href="#activity-1">1</a></li>
+                <li><a href="#activity-2">2</a></li>
+                <li><a href="#activity-3">3</a></li>
+                <li><a href="#activity-4">4</a></li>
+            </ul>
+
+            <div class="sidebar-info">
+                <p>💡 Cada actividad está cuidadosamente diseñada para involucrar a los estudiantes.</p>
+                <p>⏱️ Se proporcionan estimaciones de tiempo para cada actividad para ayudarle a mantener el rumbo.</p>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+
+            <button id="toggle-dialogues">Mostrar todos los diálogos</button>
+
+            <!-- SECCIÓN "DE UN VISTAZO" (ANTES ACTIVITY-0) -->
+            <div class="activity-card" id="activity-0">
+                <h2><span class="book-icon">📝</span> De un Vistazo: Sesión Gnius</h2>
+                <p class="overview-subtitle">Resumen rápido de objetivos, materiales y preparación para el facilitador.</p>
+                <div class="overview-table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 50%;">Objetivos, Tácticas y Entregable</th>
+                                <th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <strong>Objetivos:</strong>
+                                    <ul>
+                                        <li>Comprender el concepto de IA cuántica y otras fronteras tecnológicas emergentes.</li>
+                                        <li>Comparar la IA cuántica con la IA actual y discutir sus aplicaciones esperadas.</li>
+                                        <li>Analizar las implicaciones éticas y sociales del desarrollo tecnológico exponencial.</li>
+                                        <li>Debatir los límites éticos de sistemas tecnológicos no comprendidos en su totalidad.</li>
+                                        <li>Explorar críticamente el futuro de las tecnologías emergentes como la IA cuántica.</li>
+                                    </ul>
+                                    <strong>Secuencia de Clase:</strong>
+                                    <ul>
+                                        <li><strong class="tactic-highlight">Recuerdo Relámpago</strong></li>
+                                        <li><strong class="tactic-highlight">Conexión Ada</strong></li>
+                                        <li><strong class="tactic-highlight">Challenge Express</strong></li>
+                                        <li><strong class="tactic-highlight">Ticket de Salida/Tweet de Aprendizaje</strong></li>
+                                    </ul>
+                                    <strong>Entregable Clave:</strong>
+                                    <ul>
+                                        <li>"Tweet de Aprendizaje" individual como declaración final sobre el rol de la humanidad en el futuro tecnológico.</li>
+                                        <li>Borrador del "Protocolo Prometeo" con 3 principios de gobernanza para una IA cuántica.</li>
+                                    </ul>
+                                </td>
+                                <td>
+                                    <strong>Materiales Específicos:</strong>
+                                    <ul>
+                                        <li>Proyector o pantalla interactiva.</li>
+                                        <li>Conexión a internet estable.</li>
+                                        <li>Chat de "Ada" activo y funcionando.</li>
+                                        <li>Presentación de diapositivas.</li>
+                                    </ul>
+                                    <strong>Preparación Previa para ESTA Sesión:</strong>
+                                    <ol>
+                                        <li><strong>Revisión de Misión (Interna):</strong>
+                                            <ul>
+                                                <li>Verificar conexión a internet.</li>
+                                                <li>Asegurar disponibilidad y carga de los dispositivos físicos (ej. tabletas, ordenadores).</li>
+                                                <li>Tener la presentación de diapositivas lista y en orden.</li>
+                                                <li>Probar el chat "Ada" para asegurar su operatividad.</li>
+                                            </ul>
+                                        </li>
+                                        <li><strong>Familiarización:</strong> Revisar el flujo de la sesión, los diálogos sugeridos y los tiempos de cada actividad.</li>
+                                    </ol>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <!-- FIN DE LA SECCIÓN "DE UN VISTAZO" -->
+
+            <div class="activity-card" id="activity-1">
+                <h2>⚡ Actividad 1: Recuerdo Relámpago ⏰ 5 minutos</h2>
+                <p>Activar el pensamiento estratégico sobre el dilema central de la marca personal de la misión anterior.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Recuerdo Relámpago ⏰ 3 minutos</h3>
+                            <p>Revisar diapositiva 2. Recuerdo Relámpago: Ranking Relámpago.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Vamos a empezar con una prueba final de juicio estratégico. De la misión pasada sobre el dilema de la marca personal, en pantalla tienen tres estrategias:<br>1. Autenticidad Radical, 2. Adaptación Inteligente, 3. Autenticidad Estratégica (la tercera vía).<br>En equipos, ordénenlas de la más a la menos efectiva para construir una carrera de largo plazo en un mundo dominado por IA. Justifiquen su ranking.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Recuerdo Relámpago ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 3. Conexión con la nueva misión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"En la misión pasada, debatimos cómo navegar el presente. Hoy, damos un salto cuántico hacia el futuro. Las IAs que hemos analizado hasta ahora son el equivalente a una máquina de vapor. Lo que viene es el motor de fusión. Hoy no vamos a analizar lo que la IA es, pero lo que podría ser, y qué nuevos principios éticos necesitaremos para gobernar un poder que apenas empezamos a comprender.”</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-2">
+                <h2>⚡ Actividad 2: Conexión Ada ⏰ 20 minutos</h2>
+                <p>Fomentar una interacción autónoma y reflexiva con la plataforma, siguiendo el protocolo de comunicación.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Conexión Ada ⏰ 1 minutos</h3>
+                            <p>Revisar diapositiva 4. Conexión Ada: Misión Uranio.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Conéctense. Inicien saludando a Ada. La clave final de su trayecto es:<br><strong>Misión Uranio.</strong> ⚛️<br>Ada los llevará a un viaje conceptual a la frontera de la tecnología, explicándoles qué es la computación cuántica y sus implicaciones. Su objetivo no es volverse expertos, sino entender la magnitud del salto que se avecina.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Conexión Ada ⏰ 19 minutos</h3>
+                            <p>Revisar diapositiva 5. Temporizador 20 min.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-3">
+                <h2>⚡ Actividad 3: Challenge Express ⏰ 10 minutos</h2>
+                <p>Presentar un reto de diseño de políticas de gobernanza para una tecnología emergente de poder sin precedentes.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Challenge Express ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 6. Challenge Express: El Consejo de Seguridad Global - El Protocolo 'Prometeo'.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"El escenario: la primera IA cuántica funcional, llamada 'Prometeo', ha sido creada. Es capaz de romper cualquier encriptación actual, simular moléculas para crear medicamentos en días y predecir patrones climáticos con una precisión casi perfecta. El poder es inmenso. El riesgo, también. Si cae en manos equivocadas, o si sus decisiones son incomprensibles para sus creadores, las consecuencias podrían ser catastróficas. <br> Ustedes son el Consejo de Seguridad Global de la ONU. Su misión: redactar el Protocolo Prometeo, la primera directiva internacional para gobernar esta nueva era.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Challenge Express ⏰ 5 minutos</h3>
+                            <p>Revisar diapositiva 7. Acción: Diseño del Protocolo 'Prometeo'.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"En sus equipos de 3 integrantes, tienen 5 minutos para diseñar un protocolo con 3 artículos fundamentales. No son leyes técnicas, son principios de gobernanza. <br>
+                                    1. <strong>Artículo de Soberanía (El Control Humano):</strong>¿Cómo garantizan que el control final siempre sea humano? (Ej: 'Se prohíbe conectar a Prometeo a cualquier sistema de armas autónomo. Todas sus acciones de alto impacto deben ser validadas por un comité humano').<br>
+                                    2. <strong>Artículo de Transparencia (La Caja Negra):</strong>¿Cómo manejan una tecnología cuyas decisiones pueden ser demasiado complejas para que un humano las entienda? (Ej: 'Aunque no se entienda el 'cómo', Prometeo debe ser capaz de explicar el 'porqué' de sus conclusiones en un lenguaje comprensible para los auditores'). <br>
+                                    3. <strong>Artículo de Equidad (El Acceso):</strong>¿Cómo evitan que esta tecnología crea una brecha insalvable entre las naciones que la tienen y las que no? (Ej: 'Cualquier descubrimiento de Prometeo en medicina o ciencia climática será declarado patrimonio de la humanidad y de acceso abierto'). <br>
+                                 Diseñen su protocolo.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Challenge Express ⏰ 3 minutos</h3>
+                            <p>Revisar diapositiva 8. Acción: La Cumbre Global.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Ahora, cada delegación presentará su protocolo en esta cumbre global. Tienen 90 segundos. No solo lean los artículos. Defiiendan su visión. ¿Por qué su principio de soberanía es el más robusto? ¿Por qué su enfoque sobre la equidad es el más justo? Convenzan al mundo de que su protocolo es el que mejor equilibra el inmenso potencial de Prometeo con la seguridad de la humanidad".</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-4">
+                <h2>⚡ Actividad 4: Ticket de Salida/Tweet de Aprendizaje ⏰ 5 minutos</h2>
+                <p>Destilar todo el aprendizaje del curso en una declaración final sobre el rol de la humanidad en el futuro tecnológico.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Ticket de Salida/Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 10. Ticket de Salida: Declaración Final.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Para concluir, no un resumen de la clase, sino de todo su viaje. Redacten un tweet que sea su declaración final, su manifiesto como la generación que heredará y gobernará estas tecnologías.<br> 📣Ejemplo del maestro: El poder de nuestra tecnología crece de forma exponencial, pero nuestra sabiduría debe crecer aún más rápido. Mi misión: no ser solo un creador de herramientas, sino un guardián de los valores que deben guiarlas. #SabiduríaExponencial<br> Ahora ustedes.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Ticket de Salida/Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 11. Puesta en común.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Compartan su declaración final con un compañero. Reconozcan el inmenso crecimiento en su pensamiento estratégico desde la primera misión hasta hoy".</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Ticket de Salida/Tweet de Aprendizaje ⏰ 1 minutos</h3>
+                            <p>Revisar diapositiva 12. Cierre de Misión y del Ciclo.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Hoy no hablaron de un futuro lejano. Debatieron sobre los principios que definirán su mundo. Han pasado de ser estudiantes a ser los estrategas, los éticos y los líderes que el futuro necesita con urgencia. El trabajo apenas comienza, pero ustedes están listos. Misión final completada. Con honores. ✅"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
